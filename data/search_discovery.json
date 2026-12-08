@@ -12,18 +12,6 @@
     "detail_status": "Pending original job-page verification"
   },
   {
-    "discovery_url": "https://bare.bamboohr.com/careers/643",
-    "title": "US Accounts & Customer Support Executive - Remote at Bare",
-    "snippet": "",
-    "source": "Search/exa",
-    "query": "site:*.bamboohr.com customer support India",
-    "score": 100,
-    "company": "",
-    "seed_type": "Google Job Page",
-    "crawl_seed": "Yes",
-    "detail_status": "Pending original job-page verification"
-  },
-  {
     "discovery_url": "https://tripjack.keka.com/careers/jobdetails/65862",
     "title": "Travel Consultant - Contact Center",
     "snippet": "",
@@ -60,6 +48,30 @@
     "detail_status": "Pending original job-page verification"
   },
   {
+    "discovery_url": "https://netfoundry.bamboohr.com/careers/72",
+    "title": "Technical Support Engineer at Netfoundry",
+    "snippet": "",
+    "source": "Search/exa",
+    "query": "site:*.bamboohr.com customer support India",
+    "score": 100,
+    "company": "",
+    "seed_type": "Google Job Page",
+    "crawl_seed": "Yes",
+    "detail_status": "Pending original job-page verification"
+  },
+  {
+    "discovery_url": "https://primetrace.keka.com/careers/jobdetails/92398",
+    "title": "Support & Operations Executive",
+    "snippet": "",
+    "source": "Search/exa",
+    "query": "site:*.keka.com (jobs OR careers) India customer support",
+    "score": 100,
+    "company": "Support & Operations Executive",
+    "seed_type": "Google Job Page",
+    "crawl_seed": "Yes",
+    "detail_status": "Pending original job-page verification"
+  },
+  {
     "discovery_url": "https://dynamix.jobs.personio.com/job/2427123?language=en",
     "title": "Service Desk Technician | Jobs at Dynamix - We make IT work",
     "snippet": "",
@@ -84,13 +96,13 @@
     "detail_status": "Pending original job-page verification"
   },
   {
-    "discovery_url": "https://solutionsmetrix.bamboohr.com/careers/137",
-    "title": "Senior Support Developer, Creatio at Solutionsmetrix",
+    "discovery_url": "https://forterro.pinpointhq.com/en/postings/ffba1e0d-efe2-4e13-90e0-af5037be640a",
+    "title": "Senior, 2nd Line Customer Support - India, Bangalore | Forterro Careers",
     "snippet": "",
     "source": "Search/exa",
-    "query": "site:*.bamboohr.com customer support India",
+    "query": "site:*.pinpointhq.com support India",
     "score": 100,
-    "company": "Senior Support Developer, Creatio at Solutionsmetrix",
+    "company": "",
     "seed_type": "Google Job Page",
     "crawl_seed": "Yes",
     "detail_status": "Pending original job-page verification"
@@ -103,6 +115,18 @@
     "query": "site:*.jobs.personio.com support India",
     "score": 100,
     "company": "",
+    "seed_type": "Google Job Page",
+    "crawl_seed": "Yes",
+    "detail_status": "Pending original job-page verification"
+  },
+  {
+    "discovery_url": "https://solutionsmetrix.bamboohr.com/careers/137",
+    "title": "Senior CRM Support Developer (L3 Support) at Solutionsmetrix",
+    "snippet": "",
+    "source": "Search/exa",
+    "query": "site:*.bamboohr.com customer support India",
+    "score": 100,
+    "company": "Senior CRM Support Developer (L3 Support) at Solutionsmetrix",
     "seed_type": "Google Job Page",
     "crawl_seed": "Yes",
     "detail_status": "Pending original job-page verification"
@@ -300,6 +324,18 @@
     "detail_status": "Pending original job-page verification"
   },
   {
+    "discovery_url": "https://alkira.bamboohr.com/careers/279",
+    "title": "Escalation Engineer (India) at Alkira",
+    "snippet": "",
+    "source": "Search/exa",
+    "query": "site:*.bamboohr.com customer support India",
+    "score": 100,
+    "company": "Escalation Engineer (India) at Alkira",
+    "seed_type": "Google Job Page",
+    "crawl_seed": "Yes",
+    "detail_status": "Pending original job-page verification"
+  },
+  {
     "discovery_url": "https://www.comeet.com/jobs/matrix-ifs/19.00F/enterprise-sales-director/E8.479",
     "title": "Enterprise Sales Director at Matrix Global - Comeet",
     "snippet": "",
@@ -349,7 +385,7 @@
   },
   {
     "discovery_url": "https://indrive.pinpointhq.com/en/postings/9f022cc7-0ef1-4525-8f1e-b3c6c59639c1",
-    "title": "Customer Support Specialist - India | inDrive Careers",
+    "title": "Customer Support Specialist at Indrive",
     "snippet": "",
     "source": "Search/exa",
     "query": "site:*.pinpointhq.com support India",
@@ -361,18 +397,6 @@
   },
   {
     "discovery_url": "https://adda247.keka.com/careers/jobdetails/115811",
-    "title": "Customer Support Executive",
-    "snippet": "",
-    "source": "Search/exa",
-    "query": "site:*.keka.com (jobs OR careers) India customer support",
-    "score": 100,
-    "company": "",
-    "seed_type": "Google Job Page",
-    "crawl_seed": "Yes",
-    "detail_status": "Pending original job-page verification"
-  },
-  {
-    "discovery_url": "https://sidsfarm.keka.com/careers/jobdetails/86466?gh_src=Omnivore+job+board",
     "title": "Customer Support Executive",
     "snippet": "",
     "source": "Search/exa",
@@ -552,8 +576,8 @@
     "detail_status": "Pending original job-page verification"
   },
   {
-    "discovery_url": "https://forterro.pinpointhq.com/postings/b25b9358-abcc-4cbf-a873-edda38d8d57a",
-    "title": "2nd Line Customer Support Engineer - India, Bangalore | Forterro Careers",
+    "discovery_url": "https://forterro.pinpointhq.com/en/postings/b25b9358-abcc-4cbf-a873-edda38d8d57a",
+    "title": "2nd Line Customer Support Engineer at Forterro",
     "snippet": "",
     "source": "Search/exa",
     "query": "site:*.pinpointhq.com support India",
@@ -599,13 +623,13 @@
     "detail_status": "Review; target role not confirmed in search result"
   },
   {
-    "discovery_url": "https://davies.pinpointhq.com/en/postings/0e317376-9843-42aa-94f8-d6348605e881",
-    "title": "Senior Associate - IT Service Operations at Davies",
+    "discovery_url": "https://gentrack.pinpointhq.com/en/postings/0851594c-dd76-4a4a-a3e6-6617bf4fd8d4",
+    "title": "Service Operations Manager at Gentrack",
     "snippet": "",
     "source": "Search/exa",
     "query": "site:*.pinpointhq.com support India",
     "score": 60,
-    "company": "Senior Associate",
+    "company": "Service Operations Manager at Gentrack",
     "seed_type": "Search Result",
     "crawl_seed": "No",
     "detail_status": "Review; target role not confirmed in search result"
@@ -659,17 +683,6 @@
     "detail_status": "Review; target role not confirmed in search result"
   },
   {
-    "discovery_url": "https://princesscruises.pinpointhq.com/india",
-    "title": "India | Princess Cruises Careers",
-    "snippet": "",
-    "source": "Google/exa",
-    "query": "site:*.pinpointhq.com support India",
-    "score": 55,
-    "company": "India | Princess Cruises Careers",
-    "seed_type": "Google Career Page",
-    "crawl_seed": "No"
-  },
-  {
     "discovery_url": "https://hollandamericagroup.pinpointhq.com/india-cssi",
     "title": "India - CSSI | Holland America Line & Seabourn Careers",
     "snippet": "",
@@ -677,6 +690,17 @@
     "query": "site:*.pinpointhq.com support India",
     "score": 55,
     "company": "India",
+    "seed_type": "Google Career Page",
+    "crawl_seed": "No"
+  },
+  {
+    "discovery_url": "https://remote.com/jobs",
+    "title": "Find remote jobs | Remote",
+    "snippet": "You can no longer search or apply for jobs. If you have an account, you can still log in until December 31, 2026, to download your data or delete your account. Learn more. Copyright © 2024. Remote Technology, Inc. All rights reserved.",
+    "source": "Google/bing_rss",
+    "query": "\"remote support jobs\" India careers",
+    "score": 55,
+    "company": "Find remote jobs | Remote",
     "seed_type": "Google Career Page",
     "crawl_seed": "No"
   }
