@@ -80,17 +80,6 @@
     "detail_status": "Pending original job-page verification"
   },
   {
-    "discovery_url": "https://www.jobleads.com/in/job/implementation-specialist--dadri--e9c1d116965500448e3ae43f265768c00",
-    "title": "Implementation Specialist",
-    "snippet": "Base.com | Uttar Pradesh | JobLeads | Base.com is seeking an Implementation Specialist for a full-time, hybrid role based in India. You will guide customers through end-to-end implementation of Base.com’s ecommerce management platform, including requirements gathering, configuration, data migration, and onboarding. Responsibilities include setting up integrations, conducting testing, delivering training, and ensuring smooth go-live with proactive support and documentation for continuous improvement. Qualifications Analytical ability to interpret client requirements and assess data quality.Experience configuring SaaS platforms, man",
-    "source": "Google Jobs/SerpApi",
-    "query": "implementation onboarding India hybrid customer",
-    "score": 100,
-    "company": "Base.com",
-    "seed_type": "Google Jobs Apply URL",
-    "crawl_seed": "Yes"
-  },
-  {
     "discovery_url": "https://mosaicwellness.keka.com/careers/jobdetails/93349",
     "title": "Customer Experience – Manager",
     "snippet": "Mandatory: Proven experience managing customers across the USA or India markets. Experience managing customer service for marketplace and D2C channels and ...",
@@ -159,15 +148,15 @@
     "detail_status": "Pending original job-page verification"
   },
   {
-    "discovery_url": "https://www.google.com/search?ibp=htl%3Bjobs&q=implementation+onboarding+India+hybrid+customer&htidocid=7sZk7WcGyFGiWbgIAAAAAA%3D%3D&hl=en-IN&shem=epsd1%2Cesd2e%2Crimspwouoe%2Csdpie&shndl=37&shmd=H4sIAAAAAAAA_xWLMQ7CMAwAxdofwOSZoUGVWGBjQd2QEHPlBisJSuIo9tCRB7DxQ15Cs9xyd91n0w1jKpESZUUNnOFeyAaMQRR-7y-8eAYhrNbDKq_MLtLu7FWLnIwRib2TdtrecjKcaebFrJM0TOKxUomoNA3Hw9KX7PbbCwq1GkKGhypWuFV8kvg_KTcWJY8AAAA&shmds=v1_Ac3VAozIOIJleP6WTE01lCTzsvGU15C62qFwigELZ7d0IMBlVA&source=sh%2Fx%2Fjob%2Fli%2Fm1%2F1",
-    "title": "Implementation Specialist",
-    "snippet": "Base.com | Uttar Pradesh | JobLeads | Base.com is seeking an Implementation Specialist for a full-time, hybrid role based in India. You will guide customers through end-to-end implementation of Base.com’s ecommerce management platform, including requirements gathering, configuration, data migration, and onboarding. Responsibilities include setting up integrations, conducting testing, delivering training, and ensuring smooth go-live with proactive support and documentation for continuous improvement. Qualifications Analytical ability to interpret client requirements and assess data quality.Experience configuring SaaS platforms, man",
-    "source": "Google Jobs/SerpApi",
-    "query": "implementation onboarding India hybrid customer",
-    "score": 90,
-    "company": "Base.com",
-    "seed_type": "Google Jobs Result",
-    "crawl_seed": "No"
+    "discovery_url": "https://www.rozee.pk/job/jsearch/q/47.55555,%20-122.55555",
+    "title": "47.55555, -122.55555 jobs in Pakistan - ROZEE.PK",
+    "snippet": "47.55555, -122.55555 jobs in Pakistan - ROZEE.PK, Find the latest jobs in Pakistan from top companies on ROZEE.PK. Search by city, industry and skills, and apply for free.",
+    "source": "Google/bing_rss",
+    "query": "site:*.manatal.com India customer support",
+    "score": 95,
+    "company": "47.55555, -122.55555 jobs in Pakistan",
+    "seed_type": "Google Career Page",
+    "crawl_seed": "Yes"
   },
   {
     "discovery_url": "https://www.keka.com/careers",
